@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #1a2a3a;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-50;
+  }
+}
+
+.prose {
+  @apply text-zinc-700 leading-relaxed;
+}
+
+.prose p {
+  @apply mb-6;
+}
+
+.news-card-category {
+  @apply bg-slate-900 text-white text-xs font-bold px-3 py-1 rounded-full;
+}
